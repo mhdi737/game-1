@@ -1,0 +1,15 @@
+html {
+  direction: rtl;
+}
+
+#menu {
+  text-align: center;
+}
+
+button {
+  height: min(14vh, 22vw);
+  width: min(14vh, 22vw);
+  border-radius: min(3vh, 4vw);
+  font-size: min(9vh, 12vw);
+  border-width: min(1vh, 2vw);
+}

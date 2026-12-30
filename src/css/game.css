@@ -1,0 +1,52 @@
+html {
+  text-align: center;
+}
+
+#levelSpan {
+  font-size: 4vh;
+  font-weight: 600;
+  font-family: monospace;
+}
+
+#questionSpan {
+  font-size: 4vh;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+canvas {
+  max-width: 90%;
+  max-height: 40vh;
+  transition: .2s;
+}
+
+button {
+  display: inline-flex;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 3vh;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  color:darkslategray;
+}
+
+#topDiv {
+  width: 100%;
+  text-align: center;
+  height: 25vh;
+  padding-bottom: 2vh;
+}
+
+#answerDiv {
+  direction: rtl;
+}
+
+#p1 {
+  position: absolute;
+  bottom: 3vh;
+  right: 3vh;
+}
+
+#p1 button {
+  height: 7vh;
+  width: 7vh;
+}

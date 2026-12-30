@@ -1,0 +1,48 @@
+{
+  "question": "أكبر قارات العالم",
+  "answer": "آسيا",
+  "map": " 0000\n0000000\n0000000\n000 000\n00000\n00\n00",
+  "entities": [
+    {
+      "type": "player",
+      "x": 0,
+      "y": 2
+    },
+    {
+      "type": "letter",
+      "letter": "آ",
+      "x": 5,
+      "y": 2
+    },
+    {
+      "type": "letter",
+      "letter": "س",
+      "x": 1,
+      "y": 5
+    },
+    {
+      "type": "letter",
+      "letter": "ي",
+      "x": 2,
+      "y": 3
+    },
+    {
+      "type": "letter",
+      "letter": "ي",
+      "x": 4,
+      "y": 0
+    },
+    {
+      "type": "letter",
+      "letter": "ا",
+      "x": 3,
+      "y": 1
+    },
+    {
+      "type": "letter",
+      "letter": "ي",
+      "x": 0,
+      "y": 3
+    }
+  ]
+}

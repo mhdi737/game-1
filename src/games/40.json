@@ -1,0 +1,73 @@
+{
+  "question": "يستخدم لفتح القفل",
+  "answer": "مفتاح",
+  "map": "00 00\n00 00\n 0 0\n00 00\n00000",
+  "entities": [
+    {
+      "type": "player",
+      "x": 1,
+      "y": 0
+    },
+    {
+      "type": "door",
+      "x": 1,
+      "y": 2
+    },
+    {
+      "type": "door",
+      "x": 2,
+      "y": 4
+    },
+    {
+      "type": "box",
+      "x": 3,
+      "y": 2
+    },
+    {
+      "type": "key",
+      "x": 1,
+      "y": 1
+    },
+    {
+      "type": "key",
+      "x": 1,
+      "y": 3
+    },
+    {
+      "type": "letter",
+      "letter": "ح",
+      "x": 4,
+      "y": 1
+    },
+    {
+      "type": "letter",
+      "letter": "م",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "type": "letter",
+      "letter": "ف",
+      "x": 0,
+      "y": 1
+    },
+    {
+      "type": "letter",
+      "letter": "ت",
+      "x": 0,
+      "y": 3
+    },
+    {
+      "type": "letter",
+      "letter": "ا",
+      "x": 0,
+      "y": 4
+    },
+    {
+      "type": "letter",
+      "letter": "ج",
+      "x": 1,
+      "y": 4
+    }
+  ]
+}

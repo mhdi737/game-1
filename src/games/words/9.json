@@ -1,0 +1,41 @@
+{
+  "question": "الذي يصنع الأثاث من الخشب",
+  "answer": "نجار",
+  "map": "0000\n00000\n0 0 0\n0",
+  "entities": [
+    {
+      "type": "player",
+      "x": 1,
+      "y": 1
+    },
+    {
+      "type": "box",
+      "x": 1,
+      "y": 0
+    },
+    {
+      "type": "letter",
+      "letter": "ن",
+      "x": 4,
+      "y": 2
+    },
+    {
+      "type": "letter",
+      "letter": "ج",
+      "x": 2,
+      "y": 2
+    },
+    {
+      "type": "letter",
+      "letter": "ا",
+      "x": 0,
+      "y": 2
+    },
+    {
+      "type": "letter",
+      "letter": "ر",
+      "x": 0,
+      "y": 3
+    }
+  ]
+}

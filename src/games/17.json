@@ -1,0 +1,100 @@
+{
+  "question": "من سور القرآن الكريم",
+  "answer": "المنافقون",
+  "map": "000000\n000000\n000000\n000000\n000000",
+  "entities": [
+    {
+      "type": "player",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "type": "box",
+      "x": 5,
+      "y": 2
+    },
+    {
+      "type": "box",
+      "x": 3,
+      "y": 3
+    },
+    {
+      "type": "letter",
+      "letter": "ا",
+      "x": 1,
+      "y": 0
+    },
+    {
+      "type": "letter",
+      "letter": "ل",
+      "x": 2,
+      "y": 0
+    },
+    {
+      "type": "letter",
+      "letter": "م",
+      "x": 3,
+      "y": 0
+    },
+    {
+      "type": "letter",
+      "letter": "ن",
+      "x": 4,
+      "y": 0
+    },
+    {
+      "type": "letter",
+      "letter": "ا",
+      "x": 5,
+      "y": 0
+    },
+    {
+      "type": "letter",
+      "letter": "ف",
+      "x": 4,
+      "y": 3
+    },
+    {
+      "type": "letter",
+      "letter": "ف",
+      "x": 5,
+      "y": 3
+    },
+    {
+      "type": "letter",
+      "letter": "ق",
+      "x": 1,
+      "y": 3
+    },
+    {
+      "type": "letter",
+      "letter": "ق",
+      "x": 2,
+      "y": 3
+    },
+    {
+      "type": "letter",
+      "letter": "ق",
+      "x": 0,
+      "y": 3
+    },
+    {
+      "type": "letter",
+      "letter": "ق",
+      "x": 1,
+      "y": 2
+    },
+    {
+      "type": "letter",
+      "letter": "و",
+      "x": 1,
+      "y": 4
+    },
+    {
+      "type": "letter",
+      "letter": "ن",
+      "x": 0,
+      "y": 4
+    }
+  ]
+}

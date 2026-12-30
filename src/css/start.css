@@ -1,0 +1,18 @@
+html {
+  direction: rtl;
+  text-align: center;
+}
+
+button {
+  height: min(30vw, 30vh);
+  width: min(70vw, 70vh);
+  border-radius: min(4vw, 25px);
+  font-size: max(6vw, 6vh);
+  border: none;
+  background-color: wheat;
+  margin: min(4vw, 4vh);
+}
+
+body {
+  padding: min(5vw, 1vh);
+}

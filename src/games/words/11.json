@@ -1,0 +1,40 @@
+{
+  "question": "فاكهة",
+  "answer": "موز",
+  "map": " 00000\n 00000\n000 000\n000 000",
+  "entities": [
+    {
+      "type": "player",
+      "x": 1,
+      "y": 2
+    },
+    {
+      "type": "box",
+      "x": 2,
+      "y": 2
+    },
+    {
+      "type": "box",
+      "x": 2,
+      "y": 0
+    },
+    {
+      "type": "letter",
+      "letter": "م",
+      "x": 3,
+      "y": 1
+    },
+    {
+      "type": "letter",
+      "letter": "و",
+      "x": 0,
+      "y": 2
+    },
+    {
+      "type": "letter",
+      "letter": "ز",
+      "x": 6,
+      "y": 2
+    }
+  ]
+}

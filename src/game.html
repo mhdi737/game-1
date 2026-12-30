@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <script src="js/serverCall.js"></script>
+  <script src="js/area.js"></script>
+  <script src="js/entities/entity.js"></script>
+  <script src="js/entities/player.js"></script>
+  <script src="js/entities/box.js"></script>
+  <script src="js/entities/letter.js"></script>
+  <script src="js/entities/key.js"></script>
+  <script src="js/entities/door.js"></script>
+  <script src="js/script.js"></script>
+  <link href="css/style.css" rel="stylesheet">
+  <link href="css/game.css" rel="stylesheet">
+</head>
+
+<body>
+  <div id="topDiv">
+    <button onclick="pause()"><img src="svg/apps.svg"></button>
+    <button onclick="restart()"><img src="svg/reload.svg"></button>
+    <button><img src="svg/zoom.svg" onclick="zoom(this)"></button>
+    <span id="levelSpan"></span><br>
+    <span id="questionSpan"></span><br>
+    <div id="answerDiv"></div>
+  </div>
+  <canvas height="800" width="800"></canvas>
+  <table id="p1">
+    <tr>
+      <td></td>
+      <td><button id="pw"></button></td>
+    </tr>
+    <tr>
+      <td><button id="pa"></button></td>
+      <td></td>
+      <td><button id="pd"></button></td>
+    </tr>
+    <tr>
+      <td></td>
+      <td><button id="ps"></button></td>
+    </tr>
+  </table>
+</body>
+
+</html>

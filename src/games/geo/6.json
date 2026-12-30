@@ -1,0 +1,74 @@
+{
+  "question": "دولة في أوروبا",
+  "answer": "أسبانيا",
+  "map": "0 0000\n0000 0\n0 0000\n000000",
+  "entities": [
+    {
+      "type": "player",
+      "x": 0,
+      "y": 2
+    },
+    {
+      "type": "box",
+      "x": 0,
+      "y": 4
+    },
+    {
+      "type": "box",
+      "x": 2,
+      "y": 4
+    },
+    {
+      "type": "box",
+      "x": 3,
+      "y": 3
+    },
+    {
+      "type": "box",
+      "x": 3,
+      "y": 4
+    },
+    {
+      "type": "letter",
+      "letter": "أ",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "type": "letter",
+      "letter": "ا",
+      "x": 5,
+      "y": 2
+    },
+    {
+      "type": "letter",
+      "letter": "ا",
+      "x": 4,
+      "y": 0
+    },
+    {
+      "type": "letter",
+      "letter": "ب",
+      "x": 2,
+      "y": 0
+    },
+    {
+      "type": "letter",
+      "letter": "س",
+      "x": 2,
+      "y": 3
+    },
+    {
+      "type": "letter",
+      "letter": "ي",
+      "x": 3,
+      "y": 0
+    },
+    {
+      "type": "letter",
+      "letter": "ن",
+      "x": 5,
+      "y": 0
+    }
+  ]
+}

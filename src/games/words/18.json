@@ -1,0 +1,51 @@
+{
+  "question": "من أثاث البيت",
+  "answer": "سرير",
+  "map": "  0\n 000\n00000\n00000\n00000\n00000",
+  "entities": [
+    {
+      "type": "player",
+      "x": 0,
+      "y": 2
+    },
+    {
+      "type": "box",
+      "x": 0,
+      "y": 4
+    },
+    {
+      "type": "box",
+      "x": 2,
+      "y": 5
+    },
+    {
+      "type": "box",
+      "x": 3,
+      "y": 3
+    },
+    {
+      "type": "letter",
+      "letter": "س",
+      "x": 4,
+      "y": 2
+    },
+    {
+      "type": "letter",
+      "letter": "ر",
+      "x": 1,
+      "y": 1
+    },
+    {
+      "type": "letter",
+      "letter": "ر",
+      "x": 0,
+      "y": 3
+    },
+    {
+      "type": "letter",
+      "letter": "ي",
+      "x": 2,
+      "y": 0
+    }
+  ]
+}

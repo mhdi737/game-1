@@ -1,0 +1,64 @@
+{
+  "question": "شكل هندسي",
+  "answer": "مستطيل",
+  "map": " 00\n 000\n0000\n000\n 0\n000",
+  "entities": [
+    {
+      "type": "player",
+      "x": 1,
+      "y": 2
+    },
+    {
+      "type": "key",
+      "x": 2,
+      "y": 1
+    },
+    {
+      "type": "door",
+      "x": 1,
+      "y": 4
+    },
+    {
+      "type": "letter",
+      "letter": "م",
+      "x": 1,
+      "y": 3
+    },
+    {
+      "type": "letter",
+      "letter": "ت",
+      "x": 2,
+      "y": 0
+    },
+    {
+      "type": "letter",
+      "letter": "س",
+      "x": 2,
+      "y": 3
+    },
+    {
+      "type": "letter",
+      "letter": "ي",
+      "x": 2,
+      "y": 5
+    },
+    {
+      "type": "letter",
+      "letter": "ل",
+      "x": 0,
+      "y": 5
+    },
+    {
+      "type": "letter",
+      "letter": "ط",
+      "x": 1,
+      "y": 5
+    },
+    {
+      "type": "letter",
+      "letter": "ط",
+      "x": 1,
+      "y": 1
+    }
+  ]
+}

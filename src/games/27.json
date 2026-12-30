@@ -1,0 +1,63 @@
+{
+  "question": "أقصر سور القرأن الكريم",
+  "answer": "الكوثر",
+  "map": "00000\n00 00\n0   0\n00 00\n00000",
+  "entities": [
+    {
+      "type": "player",
+      "x": 1,
+      "y": 0
+    },
+    {
+      "type": "box",
+      "x": 1,
+      "y": 3
+    },
+    {
+      "type": "box",
+      "x": 1,
+      "y": 1
+    },
+    {
+      "type": "box",
+      "x": 2,
+      "y": 0
+    },
+    {
+      "type": "letter",
+      "letter": "ك",
+      "x": 0,
+      "y": 4
+    },
+    {
+      "type": "letter",
+      "letter": "ث",
+      "x": 4,
+      "y": 3
+    },
+    {
+      "type": "letter",
+      "letter": "ا",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "type": "letter",
+      "letter": "ل",
+      "x": 3,
+      "y": 1
+    },
+    {
+      "type": "letter",
+      "letter": "و",
+      "x": 4,
+      "y": 1
+    },
+    {
+      "type": "letter",
+      "letter": "ر",
+      "x": 4,
+      "y": 2
+    }
+  ]
+}

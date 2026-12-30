@@ -1,0 +1,57 @@
+{
+  "question": "أحد أطوار القمر",
+  "answer": "هلال",
+  "map": "000000\n0 0  0\n0 0  0\n000000\n0 0  0\n000000",
+  "entities": [
+    {
+      "type": "player",
+      "x": 1,
+      "y": 0
+    },
+    {
+      "type": "box",
+      "x": 0,
+      "y": 5
+    },
+    {
+      "type": "box",
+      "x": 0,
+      "y": 4
+    },
+    {
+      "type": "box",
+      "x": 4,
+      "y": 0
+    },
+    {
+      "type": "letter",
+      "letter": "ك",
+      "x": 5,
+      "y": 0
+    },
+    {
+      "type": "letter",
+      "letter": "ا",
+      "x": 5,
+      "y": 1
+    },
+    {
+      "type": "letter",
+      "letter": "ل",
+      "x": 5,
+      "y": 5
+    },
+    {
+      "type": "letter",
+      "letter": "هـ",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "type": "letter",
+      "letter": "ل",
+      "x": 0,
+      "y": 3
+    }
+  ]
+}

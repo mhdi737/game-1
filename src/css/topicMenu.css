@@ -1,0 +1,28 @@
+td {
+  width: 47vw;
+  height: 20vw;
+  padding: 1vw;
+}
+
+html {
+  overflow: unset;
+  direction: rtl;
+}
+
+table {
+  width: 97vw;
+  margin-inline: auto;
+}
+
+button {
+  height: 100%;
+  width: 100%;
+  border-radius: min(4vw, 25px);
+  font-size: 6vw;
+  border: none;
+  background-color: wheat;
+}
+
+#return_td {
+  height: 5vh;
+}

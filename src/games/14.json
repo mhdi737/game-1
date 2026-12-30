@@ -1,0 +1,48 @@
+{
+  "question": "قوم نبي الله صالح",
+  "answer": "ثمود",
+  "map": "000\n00000\n00000\n00000\n0 000\n00000",
+  "entities": [
+    {
+      "type": "player",
+      "x": 1,
+      "y": 0
+    },
+    {
+      "type": "letter",
+      "letter": "ث",
+      "x": 4,
+      "y": 4
+    },
+    {
+      "type": "letter",
+      "letter": "م",
+      "x": 0,
+      "y": 5
+    },
+    {
+      "type": "letter",
+      "letter": "و",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "type": "letter",
+      "letter": "د",
+      "x": 2,
+      "y": 1
+    },
+    {
+      "type": "letter",
+      "letter": "ع",
+      "x": 4,
+      "y": 1
+    },
+    {
+      "type": "letter",
+      "letter": "ا",
+      "x": 3,
+      "y": 1
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "question": "من أساسيات المطبخ",
+  "answer": "ثلاجة",
+  "map": "  0\n 000\n00000\n00000\n00000\n00000",
+  "entities": [
+    {
+      "type": "player",
+      "x": 0,
+      "y": 2
+    },
+    {
+      "type": "box",
+      "x": 0,
+      "y": 4
+    },
+    {
+      "type": "box",
+      "x": 2,
+      "y": 4
+    },
+    {
+      "type": "box",
+      "x": 3,
+      "y": 3
+    },
+    {
+      "type": "box",
+      "x": 3,
+      "y": 4
+    },
+    {
+      "type": "letter",
+      "letter": "ا",
+      "x": 3,
+      "y": 1
+    },
+    {
+      "type": "letter",
+      "letter": "ج",
+      "x": 1,
+      "y": 1
+    },
+    {
+      "type": "letter",
+      "letter": "ث",
+      "x": 0,
+      "y": 5
+    },
+    {
+      "type": "letter",
+      "letter": "ة",
+      "x": 2,
+      "y": 0
+    },
+    {
+      "type": "letter",
+      "letter": "ل",
+      "x": 2,
+      "y": 3
+    }
+  ]
+}

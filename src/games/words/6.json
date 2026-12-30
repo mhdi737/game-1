@@ -1,0 +1,42 @@
+{
+  "question": "من منتجات الحليب",
+  "answer": "جبنة",
+  "map": " 0000\n 0 0\n00000\n00000\n0000\n0 00",
+  "entities": [
+    {
+      "type": "player",
+      "x": 1,
+      "y": 0
+    },
+    {
+      "type": "letter",
+      "letter": "ج",
+      "x": 1,
+      "y": 1
+    },
+    {
+      "type": "letter",
+      "letter": "ب",
+      "x": 3,
+      "y": 1
+    },
+    {
+      "type": "letter",
+      "letter": "ن",
+      "x": 2,
+      "y": 3
+    },
+    {
+      "type": "letter",
+      "letter": "ة",
+      "x": 0,
+      "y": 5
+    },
+    {
+      "type": "letter",
+      "letter": "ل",
+      "x": 4,
+      "y": 0
+    }
+  ]
+}

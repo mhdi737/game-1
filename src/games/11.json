@@ -1,0 +1,49 @@
+{
+  "question": "تفاحة بالإنحليزي",
+  "answer": "APPLE",
+  "map": "  00\n  0\n0000\n00000\n 0000\n 00",
+  "direction": "ltr",
+  "entities": [
+    {
+      "type": "player",
+      "x": 0,
+      "y": 2
+    },
+    {
+      "type": "letter",
+      "letter": "A",
+      "x": 3,
+      "y": 2
+    },
+    {
+      "type": "letter",
+      "letter": "P",
+      "x": 4,
+      "y": 4
+    },
+    {
+      "type": "letter",
+      "letter": "P",
+      "x": 1,
+      "y": 5
+    },
+    {
+      "type": "letter",
+      "letter": "P",
+      "x": 4,
+      "y": 3
+    },
+    {
+      "type": "letter",
+      "letter": "L",
+      "x": 3,
+      "y": 0
+    },
+    {
+      "type": "letter",
+      "letter": "E",
+      "x": 0,
+      "y": 3
+    }
+  ]
+}

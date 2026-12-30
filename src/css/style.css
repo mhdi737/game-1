@@ -1,0 +1,44 @@
+button {
+  border: solid wheat 5px;
+  background-color: lightsalmon;
+  cursor: pointer;
+  border-radius: 12px;
+  height: 50px;
+  min-width: 50px;
+  padding: 0;
+  margin: 2px;
+  font-size: 30px;
+  font-family: monospace;
+  transition: .2s;
+}
+
+button:hover {
+  filter:brightness(80%);
+  scale: .92;
+}
+
+img {
+  height: 100%;
+  width: 100%;
+}
+
+span {
+  color: darkred;
+}
+
+html {
+  background-color: salmon;
+  -webkit-tap-highlight-color: transparent;
+  user-select: none;
+  overflow: hidden;
+}
+
+#return_button {
+  margin: 2vw;
+  width: max(8vh, 6vw);
+  height: max(8vh, 6vw);
+  border-radius: min(4vw, 25px);
+  font-size: 6vw;
+  border: none;
+  background-color: wheat;
+}

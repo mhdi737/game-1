@@ -1,0 +1,14 @@
+div {
+  top: 10%;
+  width: max-content;
+  left: 50%;
+  position: absolute;
+  transform: translate(-50%, 0);
+  border: 16px #8b0000 solid;
+  padding: 8px;
+  border-radius: 64px;
+}
+
+html {
+  background-color: salmon;
+}

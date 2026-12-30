@@ -1,0 +1,54 @@
+{
+  "question": "8×5",
+  "answer": "40",
+  "map": "000\n000\n000\n 0",
+  "direction": "ltr",
+  "entities": [
+    {
+      "type": "player",
+      "x": 1,
+      "y": 1
+    },
+    {
+      "type": "letter",
+      "letter": "0",
+      "x": 1,
+      "y": 3
+    },
+    {
+      "type": "letter",
+      "letter": "7",
+      "x": 0,
+      "y": 2
+    },
+    {
+      "type": "letter",
+      "letter": "4",
+      "x": 0,
+      "y": 1
+    },
+    {
+      "type": "letter",
+      "letter": "6",
+      "x": 2,
+      "y": 1
+    },
+    {
+      "type": "letter",
+      "letter": "3",
+      "x": 2,
+      "y": 0
+    },
+    {
+      "type": "letter",
+      "letter": "9",
+      "x": 2,
+      "y": 2
+    },
+    {
+      "type": "box",
+      "x": 1,
+      "y": 0
+    }
+  ]
+}

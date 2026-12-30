@@ -1,0 +1,53 @@
+{
+  "question": "يستخدم لتخزين الأشياء",
+  "answer": "صندوق",
+  "map": "000\n00000\n00000\n00000\n  000\n0000",
+  "entities": [
+    {
+      "type": "player",
+      "x": 1,
+      "y": 0
+    },
+    {
+      "type": "box",
+      "x": 1,
+      "y": 2
+    },
+    {
+      "type": "letter",
+      "letter": "ص",
+      "x": 3,
+      "y": 1
+    },
+    {
+      "type": "letter",
+      "letter": "ن",
+      "x": 0,
+      "y": 5
+    },
+    {
+      "type": "letter",
+      "letter": "د",
+      "x": 2,
+      "y": 1
+    },
+    {
+      "type": "letter",
+      "letter": "و",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "type": "letter",
+      "letter": "ق",
+      "x": 4,
+      "y": 1
+    },
+    {
+      "type": "letter",
+      "letter": "ا",
+      "x": 4,
+      "y": 4
+    }
+  ]
+}

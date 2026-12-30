@@ -1,0 +1,42 @@
+{
+  "question": "اثنين ضرب خمسة",
+  "answer": "عشرة",
+  "map": " 0 0\n00 00\n 0 000\n 0000\n   0",
+  "entities": [
+    {
+      "type": "player",
+      "x": 0,
+      "y": 1
+    },
+    {
+      "type": "letter",
+      "letter": "ع",
+      "x": 4,
+      "y": 3
+    },
+    {
+      "type": "letter",
+      "letter": "ش",
+      "x": 4,
+      "y": 2
+    },
+    {
+      "type": "letter",
+      "letter": "ر",
+      "x": 4,
+      "y": 1
+    },
+    {
+      "type": "letter",
+      "letter": "ة",
+      "x": 5,
+      "y": 2
+    },
+    {
+      "type": "letter",
+      "letter": "ة",
+      "x": 1,
+      "y": 0
+    }
+  ]
+}

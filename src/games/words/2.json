@@ -1,0 +1,42 @@
+{
+  "question": "يضيء في الظلام",
+  "answer": "مصباح",
+  "map": "0000\n 0000\n  0000",
+  "entities": [
+    {
+      "type": "player",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "type": "letter",
+      "letter": "م",
+      "x": 3,
+      "y": 0
+    },
+    {
+      "type": "letter",
+      "letter": "ص",
+      "x": 3,
+      "y": 2
+    },
+    {
+      "type": "letter",
+      "letter": "ب",
+      "x": 2,
+      "y": 2
+    },
+    {
+      "type": "letter",
+      "letter": "ا",
+      "x": 2,
+      "y": 1
+    },
+    {
+      "type": "letter",
+      "letter": "ح",
+      "x": 5,
+      "y": 2
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "question": "اسم ولد",
+  "answer": "أحمد",
+  "map": "000 000\n0000000\n000 000\n 0   0\n000 000\n0000000\n000 000",
+  "entities": [
+    {
+      "type": "player",
+      "x": 1,
+      "y": 1
+    },
+    {
+      "type": "box",
+      "x": 2,
+      "y": 1
+    },
+    {
+      "type": "letter",
+      "letter": "م",
+      "x": 3,
+      "y": 1
+    },
+    {
+      "type": "letter",
+      "letter": "ح",
+      "x": 5,
+      "y": 0
+    },
+    {
+      "type": "letter",
+      "letter": "أ",
+      "x": 5,
+      "y": 5
+    },
+    {
+      "type": "letter",
+      "letter": "م",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "type": "letter",
+      "letter": "د",
+      "x": 0,
+      "y": 2
+    },
+    {
+      "type": "letter",
+      "letter": "هـ",
+      "x": 0,
+      "y": 4
+    },
+    {
+      "type": "letter",
+      "letter": "ي",
+      "x": 2,
+      "y": 6
+    }
+  ]
+}

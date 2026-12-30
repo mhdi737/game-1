@@ -1,0 +1,57 @@
+{
+  "question": "من أثاث البيت",
+  "answer": "أريكة",
+  "map": "  0\n 000\n00000\n00000\n00000\n00000",
+  "entities": [
+    {
+      "type": "player",
+      "x": 0,
+      "y": 2
+    },
+    {
+      "type": "box",
+      "x": 0,
+      "y": 4
+    },
+    {
+      "type": "box",
+      "x": 2,
+      "y": 4
+    },
+    {
+      "type": "box",
+      "x": 3,
+      "y": 3
+    },
+    {
+      "type": "letter",
+      "letter": "ر",
+      "x": 4,
+      "y": 2
+    },
+    {
+      "type": "letter",
+      "letter": "ي",
+      "x": 1,
+      "y": 1
+    },
+    {
+      "type": "letter",
+      "letter": "أ",
+      "x": 0,
+      "y": 3
+    },
+    {
+      "type": "letter",
+      "letter": "ة",
+      "x": 2,
+      "y": 0
+    },
+    {
+      "type": "letter",
+      "letter": "ك",
+      "x": 2,
+      "y": 3
+    }
+  ]
+}

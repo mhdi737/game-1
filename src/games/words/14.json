@@ -1,0 +1,50 @@
+{
+  "question": "من المواشي",
+  "answer": "غنم",
+  "map": "0000\n0000\n 00\n 00\n0000\n0000",
+  "entities": [
+    {
+      "type": "player",
+      "x": 1,
+      "y": 0
+    },
+    {
+      "type": "box",
+      "x": 2,
+      "y": 2
+    },
+    {
+      "type": "box",
+      "x": 1,
+      "y": 1
+    },
+    {
+      "type": "box",
+      "x": 2,
+      "y": 1
+    },
+    {
+      "type": "box",
+      "x": 0,
+      "y": 5
+    },
+    {
+      "type": "letter",
+      "letter": "ن",
+      "x": 3,
+      "y": 0
+    },
+    {
+      "type": "letter",
+      "letter": "م",
+      "x": 0,
+      "y": 4
+    },
+    {
+      "type": "letter",
+      "letter": "غ",
+      "x": 2,
+      "y": 3
+    }
+  ]
+}

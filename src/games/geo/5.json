@@ -1,0 +1,62 @@
+{
+  "question": "دولة في أفريقيا",
+  "answer": "مصر",
+  "map": "0 0000\n0000 0\n000000\n000000",
+  "entities": [
+    {
+      "type": "player",
+      "x": 0,
+      "y": 2
+    },
+    {
+      "type": "box",
+      "x": 0,
+      "y": 4
+    },
+    {
+      "type": "box",
+      "x": 2,
+      "y": 4
+    },
+    {
+      "type": "box",
+      "x": 3,
+      "y": 3
+    },
+    {
+      "type": "box",
+      "x": 3,
+      "y": 4
+    },
+    {
+      "type": "letter",
+      "letter": "ص",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "type": "letter",
+      "letter": "ر",
+      "x": 5,
+      "y": 2
+    },
+    {
+      "type": "letter",
+      "letter": "ت",
+      "x": 3,
+      "y": 0
+    },
+    {
+      "type": "letter",
+      "letter": "ع",
+      "x": 2,
+      "y": 0
+    },
+    {
+      "type": "letter",
+      "letter": "م",
+      "x": 2,
+      "y": 3
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+iframe {
+  position: fixed;
+  height: 100%;
+  width: 100%;
+  top: 0;
+  left: 0;
+  border: none;
+  transition: .2s;
+}
+
+html {
+  overscroll-behavior-y: contain;
+  touch-action: none;
+  overflow: hidden;
+  background-color: salmon;
+}
+
+button {
+  border: solid;
+  background-color: aqua;
+}

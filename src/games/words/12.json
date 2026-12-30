@@ -1,0 +1,40 @@
+{
+  "question": "خضار",
+  "answer": "جزر",
+  "map": " 00000\n 00000\n000 000\n000 000",
+  "entities": [
+    {
+      "type": "player",
+      "x": 1,
+      "y": 2
+    },
+    {
+      "type": "box",
+      "x": 2,
+      "y": 2
+    },
+    {
+      "type": "box",
+      "x": 2,
+      "y": 0
+    },
+    {
+      "type": "letter",
+      "letter": "ر",
+      "x": 3,
+      "y": 1
+    },
+    {
+      "type": "letter",
+      "letter": "ز",
+      "x": 0,
+      "y": 2
+    },
+    {
+      "type": "letter",
+      "letter": "ج",
+      "x": 6,
+      "y": 2
+    }
+  ]
+}

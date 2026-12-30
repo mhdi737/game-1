@@ -1,0 +1,42 @@
+{
+  "question": "عاصمة العراق",
+  "answer": "بغداد",
+  "map": " 00000\n000 0\n 0000\n00000\n 000",
+  "entities": [
+    {
+      "type": "player",
+      "x": 1,
+      "y": 2
+    },
+    {
+      "type": "letter",
+      "letter": "ب",
+      "x": 1,
+      "y": 1
+    },
+    {
+      "type": "letter",
+      "letter": "غ",
+      "x": 3,
+      "y": 2
+    },
+    {
+      "type": "letter",
+      "letter": "د",
+      "x": 2,
+      "y": 3
+    },
+    {
+      "type": "letter",
+      "letter": "ا",
+      "x": 0,
+      "y": 3
+    },
+    {
+      "type": "letter",
+      "letter": "د",
+      "x": 4,
+      "y": 0
+    }
+  ]
+}

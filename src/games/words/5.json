@@ -1,0 +1,30 @@
+{
+  "question": "أداة تستخدم للصعود",
+  "answer": "سلم",
+  "map": "00\n 00\n  00\n   00",
+  "entities": [
+    {
+      "type": "player",
+      "x": 2,
+      "y": 2
+    },
+    {
+      "type": "letter",
+      "letter": "س",
+      "x": 1,
+      "y": 1
+    },
+    {
+      "type": "letter",
+      "letter": "ل",
+      "x": 3,
+      "y": 2
+    },
+    {
+      "type": "letter",
+      "letter": "م",
+      "x": 0,
+      "y": 0
+    }
+  ]
+}

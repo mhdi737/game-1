@@ -1,0 +1,55 @@
+{
+  "question": "عدد آيام السنة الشمسية",
+  "answer": "365",
+  "direction": "ltr",
+  "map": "000  00\n 0000000\n000  000",
+  "entities": [
+    {
+      "type": "player",
+      "x": 1,
+      "y": 1
+    },
+    {
+      "type": "letter",
+      "letter": "3",
+      "x": 3,
+      "y": 1
+    },
+    {
+      "type": "letter",
+      "letter": "6",
+      "x": 5,
+      "y": 0
+    },
+    {
+      "type": "letter",
+      "letter": "5",
+      "x": 2,
+      "y": 0
+    },
+    {
+      "type": "letter",
+      "letter": "4",
+      "x": 6,
+      "y": 0
+    },
+    {
+      "type": "letter",
+      "letter": "2",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "type": "letter",
+      "letter": "7",
+      "x": 0,
+      "y": 2
+    },
+    {
+      "type": "letter",
+      "letter": "9",
+      "x": 2,
+      "y": 2
+    }
+  ]
+}

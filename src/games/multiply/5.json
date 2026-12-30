@@ -1,0 +1,29 @@
+{
+  "question": "0×6",
+  "answer": "0",
+  "map": "000\n000\n000\n 0",
+  "direction": "ltr",
+  "entities": [
+    {
+      "type": "player",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "type": "letter",
+      "letter": "0",
+      "x": 1,
+      "y": 3
+    },
+    {
+      "type": "box",
+      "x": 1,
+      "y": 1
+    },
+    {
+      "type": "box",
+      "x": 1,
+      "y": 0
+    }
+  ]
+}

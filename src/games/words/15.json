@@ -1,0 +1,58 @@
+{
+  "question": "أحد كواكب المجموعة الشمسية",
+  "answer": "المريخ",
+  "map": "000000\n0 0  0\n0 0  0\n000000\n0 0  0\n000000",
+  "entities": [
+    {
+      "type": "player",
+      "x": 1,
+      "y": 0
+    },
+    {
+      "type": "box",
+      "x": 0,
+      "y": 5
+    },
+    {
+      "type": "box",
+      "x": 4,
+      "y": 5
+    },
+    {
+      "type": "letter",
+      "letter": "ا",
+      "x": 5,
+      "y": 0
+    },
+    {
+      "type": "letter",
+      "letter": "ل",
+      "x": 5,
+      "y": 3
+    },
+    {
+      "type": "letter",
+      "letter": "م",
+      "x": 5,
+      "y": 5
+    },
+    {
+      "type": "letter",
+      "letter": "ر",
+      "x": 2,
+      "y": 3
+    },
+    {
+      "type": "letter",
+      "letter": "ي",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "type": "letter",
+      "letter": "خ",
+      "x": 0,
+      "y": 3
+    }
+  ]
+}

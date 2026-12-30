@@ -1,0 +1,42 @@
+{
+  "question": "من سور القرآن الكريم",
+  "answer": "الليل",
+  "map": "000\n 0000\n 0\n0000\n 00",
+  "entities": [
+    {
+      "type": "player",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "type": "letter",
+      "letter": "ا",
+      "x": 1,
+      "y": 0
+    },
+    {
+      "type": "letter",
+      "letter": "ل",
+      "x": 3,
+      "y": 1
+    },
+    {
+      "type": "letter",
+      "letter": "ل",
+      "x": 2,
+      "y": 3
+    },
+    {
+      "type": "letter",
+      "letter": "ي",
+      "x": 4,
+      "y": 1
+    },
+    {
+      "type": "letter",
+      "letter": "ل",
+      "x": 0,
+      "y": 3
+    }
+  ]
+}

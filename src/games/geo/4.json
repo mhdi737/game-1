@@ -1,0 +1,62 @@
+{
+  "question": "دولة في آسيا",
+  "answer": "الهند",
+  "map": "0 0000\n0000 0\n000000\n000000",
+  "entities": [
+    {
+      "type": "player",
+      "x": 0,
+      "y": 2
+    },
+    {
+      "type": "box",
+      "x": 0,
+      "y": 4
+    },
+    {
+      "type": "box",
+      "x": 2,
+      "y": 4
+    },
+    {
+      "type": "box",
+      "x": 3,
+      "y": 3
+    },
+    {
+      "type": "box",
+      "x": 3,
+      "y": 4
+    },
+    {
+      "type": "letter",
+      "letter": "ا",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "type": "letter",
+      "letter": "د",
+      "x": 2,
+      "y": 1
+    },
+    {
+      "type": "letter",
+      "letter": "هـ",
+      "x": 3,
+      "y": 0
+    },
+    {
+      "type": "letter",
+      "letter": "ن",
+      "x": 2,
+      "y": 0
+    },
+    {
+      "type": "letter",
+      "letter": "ل",
+      "x": 2,
+      "y": 3
+    }
+  ]
+}
